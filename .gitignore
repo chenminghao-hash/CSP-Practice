@@ -1,0 +1,12 @@
+# C/C++ 编译生成的文件
+*.exe
+*.out
+*.o
+*.obj
+
+# 构建目录
+build/
+
+# Python 缓存
+__pycache__/
+*.pyc

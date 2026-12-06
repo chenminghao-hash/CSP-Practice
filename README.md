@@ -1,1 +1,7 @@
-# CSP-Practice
+# CSP 备考练习
+
+记录 CSP 备考过程中的练习代码和学习笔记。
+
+## 目录
+
+- practice：日常练习
